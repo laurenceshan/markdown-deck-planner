@@ -1,0 +1,4 @@
+interface:
+  display_name: "Markdown Deck Planner"
+  short_description: "Confirm a slide outline, then generate a traceable deck plan"
+  default_prompt: "Use $markdown-deck-planner to recommend a slide count and outline from my Markdown, collect my feedback, and generate deck-plan.json and deck-plan.md after I confirm."
