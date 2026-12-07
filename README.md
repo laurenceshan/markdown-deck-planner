@@ -24,6 +24,26 @@ flowchart LR
 
 Each slide can describe an architecture diagram, process/flowchart, timeline, Gantt chart, comparison, or metric exhibit. The plan specifies meaning and relationships; the downstream renderer chooses coordinates, typography, colors, and branding.
 
+## Before and after
+
+The same fictional [sample Markdown](assets/example-input.md) runs through this showcase, from a prose brief to a traceable plan and a visual preview in a [general business template](assets/showcase/general-template.css).
+
+**Before: the Markdown brief.** Scope, service interactions, acceptance targets, and dates start as prose.
+
+![Before: the fictional order collaboration pilot Markdown source, with numbered lines.](assets/showcase/before.png)
+
+**Skill output: the presentation plan.** The [example outline](assets/example-outline.md) recommends one cover and seven content slides. The [JSON plan](assets/example-deck-plan.json) and [readable review](assets/example-deck-plan.md) demonstrate the detailed output format, including sources and visual semantics. Eight slides is specific to this example.
+
+![Example plan overview: eight slides with titles, visual types, and source references.](assets/showcase/plan.png)
+
+**After, with a template: a visual reading preview.** A separate HTML adapter applies a neutral navy-and-teal template to the existing plan, showing architecture, a branching process, a comparison, a target metric, a timeline, and a Gantt chart.
+
+![After: eight slides rendered in a general business template, preserving the approval rework loop, target qualification, and implementation dates.](assets/showcase/after.png)
+
+The skill produces the plan; the slide images illustrate downstream rendering. These fictional fixtures do not record real user approval. In actual use, confirm both the proposed count and outline before generating the detailed plan.
+
+Open the [local HTML preview](assets/showcase/index.html) or follow the [showcase regeneration instructions](assets/showcase/README.md) to reproduce the screenshots. No external images, fonts, or services are required by the preview.
+
 ## Requirements
 
 - An agent that can read `SKILL.md`, interpret Markdown, ask the user for feedback, and write local files.
